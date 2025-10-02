@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Download TOR Browser</title>
+  <style>
+    body {
+      background-color: #f5e6ff; /* soft purple backdrop */
+      font-family: Arial, sans-serif;
+      color: #3a0ca3; /* deep purple text */
+      margin: 40px;
+      line-height: 1.6;
+    }
+    h1 {
+      color: #7209b7;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    h2 {
+      color: #7209b7;
+    }
+    a.download-link {
+      color: #1d4ed8; /* blue text for the link */
+      font-weight: bold;
+      font-size: 1.2em;
+      text-decoration: none;
+      border: 2px solid #1d4ed8;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    a.download-link:hover {
+      background-color: #1d4ed8;
+      color: white;
+    }
+    .section {
+      margin-top: 30px;
+      padding: 20px;
+      background-color: #ede0ff; /* lighter purple panels */
+      border-radius: 10px;
+    }
+    .advanced {
+      background-color: #d0bfff;
+      font-size: 0.95em;
+    }
+    .logo-small {
+      width: 30px;
+      vertical-align: middle;
+    }
+    .logo-medium {
+      width: 50px;
+    }
+  </style>
+</head>
+<body>
+  <h1>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/Tor_Browser_icon.svg" alt="TOR Logo" class="logo-medium">
+    Get the TOR Browser
+  </h1>
+  
+  <div class="section">
+    <p>
+      The TOR Browser is a special web browser designed to help you browse the internet privately and securely. 
+      It works by sending your online traffic through a network of volunteer-run servers, hiding your IP address and making it much harder to track what you’re doing online. 
+    </p>
+    <p>
+      Think of TOR as wrapping your data in protective layers—like a digital onion, hence its nickname “The Onion Router.”
+    </p>
+  </div>
+
+  <p>
+    <a href="https://www.torproject.org/download/" class="download-link" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/Tor_Browser_icon.svg" alt="TOR Logo" class="logo-small"> Go to download link
+    </a>
+  </p>
+
+  <div class="section advanced">
+    <h2>
+      Under the Hood <img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/Tor_Browser_icon.svg" alt="TOR Logo" class="logo-small"> (For the Curious Minds)
+    </h2>
+    <p>
+      TOR’s core strength comes from <strong>onion routing</strong>. Instead of connecting directly to a website, your request is bounced across three randomly chosen relays:
+    </p>
+    <ul>
+      <li><strong>Entry Node</strong> – Knows who you are (your IP address), but not where you’re going.</li>
+      <li><strong>Middle Relay</strong> – Passes data along but doesn’t know either end fully.</li>
+      <li><strong>Exit Node</strong> – Knows the destination server but not who requested it.</li>
+    </ul>
+    <p>
+      Each hop unwraps one layer of encryption, like peeling an onion, until your request reaches its destination. 
+      This layered approach separates your identity from your activity, providing strong anonymity.  
+    </p>
+    <p>
+      No privacy tool is invincible—exit nodes can see unencrypted traffic, and TOR can’t save users from clicking suspicious links. 
+      But when handled wisely, it’s among the best shields against surveillance and tracking online.
+    </p>
+  </div>
+</body>
+</html>
